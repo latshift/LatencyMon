@@ -7,7 +7,7 @@
 **LatencyMon 7.40** measures how long Windows drivers spend inside interrupt and deferred-procedure handlers, then names the modules that keep a machine from handling real-time audio without dropouts.
 
 <p align="center">
-  <a href="https://www.resplendence.com/download/LatencyMon.exe" rel="nofollow">
+  <a href="https://github.com/latprism/LatencyMon/releases/tag/7.40" rel="nofollow">
     <img src="https://img.shields.io/badge/DOWNLOAD-LatencyMon_7.40_%C2%B7_3.77_MB-00C853?style=for-the-badge&logo=windows&logoColor=white" alt="Download LatencyMon">
   </a>
 </p>
